@@ -52,9 +52,5 @@ Precision, recall and F1 are for the churn class. Logistic Regression is the str
 Single public sample; prediction date unknown (possible temporal leakage); the missing-value comparison reused
 the test set; k was not tuned; default 0.5 threshold. Next steps: cross-validation, tuning k, threshold selection.
 
-## Links
-- Report: `report/Telecom_Churn_Analysis_Report.pdf`
-- Demo video (3-5 min): [add link]
-
 ## Reproducibility notes
 Python 3.10+; libraries in `requirements.txt`; random seed 42.
