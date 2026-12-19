@@ -13,16 +13,6 @@ Telco Customer Churn data, explores churn patterns, and builds two baseline clas
 Telco Customer Churn (IBM sample data via Kaggle): 7,043 customers, 21 attributes, target `Churn` (26.54% Yes).
 Download instructions: see [`data/README.md`](data/README.md). The CSV is not included in this repo.
 
-## Repository structure
-```
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── data/README.md          # how to obtain the dataset
-├── notebooks/Telecom_Customer_Churn_Analysis.ipynb
-└── report/Telecom_Churn_Analysis_Report.pdf
-```
-
 ## How to run
 ```bash
 git clone <this-repo-url>
