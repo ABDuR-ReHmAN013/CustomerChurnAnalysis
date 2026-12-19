@@ -2,7 +2,7 @@
 
 **Course:** Introduction to Data Science (CSC-487), BSCS Semester 6, Fall 2026
 **Assignment:** Complex Computing Problem (Assignment 2)
-**Author:** [Your Name, Roll No.]
+**Author:** [AbdurRehman, 02-134241-013]
 
 ## Summary
 A telecom provider is losing customers and cannot tell which ones will leave. This project audits the
